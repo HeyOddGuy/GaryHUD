@@ -109,8 +109,8 @@ I mainly play Payload, so that’s where I’ve done most of my testing. I’m o
 
 [Let me know what you’d change](https://github.com/HeyOddGuy/GaryHUD/issues/new/choose). If something looks off, include the HUD version, map, mode, class, resolution and what you were doing. A full screenshot helps a ton. Please cover names, chat and private details first.
 
-## Credits and AI
+## Credits
 
-I came up with GaryHUD, chose the layouts and playtested it. I used ChatGPT to help with the code, artwork and animations. I used OpenAI Sound for the music and Gary’s hello. The menu effects were made with Python.
+Designed and playtested by HeyOddGuy, with AI assistance on code, artwork, animation, and audio.
 
 GaryHUD is a free, unofficial community HUD. Team Fortress 2 belongs to Valve. Thanks to [TF2 Default HUD](https://github.com/Hypnootize/TF2-Default-HUD) and [Valve’s Source SDK](https://github.com/ValveSoftware/source-sdk-2013) for the UI references. The player ZIP includes additional credits and font licenses.
