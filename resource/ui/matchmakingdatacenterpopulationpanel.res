@@ -1,0 +1,45 @@
+"Resource/UI/MatchMakingDataCenterPopulationPanel.res"
+{
+	"DataCenterPopulationPanel"
+	{
+		"fieldName"	"DataCenterPopulationPanel"
+		"xpos"	"cs-0.5"
+		"ypos"	"0"
+		"wide"	"p0.95"
+		"tall"	"16"
+		"proportionaltoparent"	"1"
+		"skip_autoresize"	"1"
+	}
+	"DataCenterNameLabel"
+	{
+		"ControlName"	"Label"
+		"fieldName"	"DataCenterNameLabel"
+		"xpos"	"4"
+		"ypos"	"0"
+		"zpos"	"3"
+		"wide"	"p0.70"
+		"tall"	"16"
+		"proportionaltoparent"	"1"
+		"labeltext"	"%datacenter_name%"
+		"textAlignment"	"west"
+		"font"	"G7Jua10"
+		"textinsetx"	"0"
+		"mouseinputenabled"	"0"
+		"fgcolor_override"	"255 242 216 255"
+		"fgcolor"	"255 242 216 255"
+	}
+	"HealthProgressBar"
+	{
+		"ControlName"	"ContinuousProgressBar"
+		"fieldName"	"HealthProgressBar"
+		"xpos"	"rs1-6"
+		"ypos"	"6"
+		"wide"	"p0.25"
+		"tall"	"5"
+		"proportionaltoparent"	"1"
+		"progress"	"0.5"
+		"fgcolor_override"	"141 197 160 255"
+		"bgcolor_override"	"9 25 36 255"
+		"paintborder"	"0"
+	}
+}

@@ -1,0 +1,7 @@
+"Modulate"
+{
+	"$basetexture"	"vgui/replay/thumbnails/g7bay/fillfilter"
+	"$vertexalpha"	"1"
+	"$translucent"	"1"
+	"$additive"	"1"
+}

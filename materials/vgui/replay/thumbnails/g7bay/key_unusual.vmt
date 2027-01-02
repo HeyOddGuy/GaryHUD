@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$basetexture"	"vgui/replay/thumbnails/g7bay/key_unusual"
+	"$ignorez"	"1"
+	"$vertexcolor"	"1"
+	"$vertexalpha"	"1"
+	"$nolod"	"1"
+	"$nofog"	"1"
+	"$translucent"	"1"
+}

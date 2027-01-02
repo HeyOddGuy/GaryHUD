@@ -1,0 +1,25 @@
+"Resource/UI/HudBowCharge.res"
+{
+	"ChargeMeter"
+	{
+		"ControlName"	"ContinuousProgressBar"
+		"fieldName"	"ChargeMeter"
+		"font"	"Default"
+		"xpos"	"-10"
+		"ypos"	"0"
+		"zpos"	"1"
+		"wide"	"1"
+		"tall"	"1"
+		"autoResize"	"0"
+		"pinCorner"	"0"
+		"visible"	"0"
+		"enabled"	"1"
+		"textAlignment"	"Left"
+		"dulltext"	"0"
+		"brighttext"	"0"
+		"fgcolor_override"	"141 197 160 255"
+		"bgcolor_override"	"9 25 36 255"
+		"paintbackground"	"0"
+		"paintborder"	"0"
+	}
+}

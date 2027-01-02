@@ -1,0 +1,14 @@
+"chapters"
+{
+	"1"	"g7moon"
+	"2"	"g7moon"
+	"3"	"g7moon"
+	"4"	"g7moon"
+}
+"BackgroundMaps"
+{
+	"1"	"g7moon"
+	"2"	"g7moon"
+	"3"	"g7moon"
+	"4"	"g7moon"
+}
