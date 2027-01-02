@@ -1,0 +1,30 @@
+name: Prepare GaryHUD Beta 16.9 for comfig
+on:
+  push:
+    branches: [comfig]
+    paths: ['.github/workflows/comfig-import.yml']
+permissions:
+  contents: write
+jobs:
+  import-release:
+    if: github.repository == 'HeyOddGuy/GaryHUD' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Verify the public beta and publish the installable tree
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/GaryHUD.zip"
+          curl --fail --location --silent --show-error --retry 2 --proto '=https' --proto-redir '=https' 'https://github.com/HeyOddGuy/GaryHUD/releases/download/v7.0-beta.16.9/GaryHUD-7.0-Beta-16.9.zip' -o "$archive"
+          echo "be66ce3f5f9786afd5a7c0a401e27b7843f43e6cd22eb41b36c48d742949e03e  $archive" | sha256sum -c -
+          unzip -q "$archive" -d "$RUNNER_TEMP/beta"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/hud.index"
+          git read-tree --empty
+          git --work-tree="$RUNNER_TEMP/beta/GaryHUD" -c core.autocrlf=false add -f --all -- .
+          tree=$(git write-tree)
+          test "$tree" = "b54f6b50775e7bc4a57e94212de7a5692e9ef61c"
+          git cat-file -e "$tree:info.vdf"
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$tree" -p "$GITHUB_SHA" -m "Publish the installable GaryHUD Midnight Beta 16.9 tree for comfig")
+          git push origin "$commit:refs/heads/comfig"
